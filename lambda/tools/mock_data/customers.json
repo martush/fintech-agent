@@ -1,0 +1,129 @@
+{
+  "C-1001": {
+    "name": "Alice Chen",
+    "segment": "retail",
+    "account_age_months": 8,
+    "products": ["savings"],
+    "lifetime_value": 420.50,
+    "email": "alice.chen@example.com",
+    "preferred_channel": "app"
+  },
+  "C-1002": {
+    "name": "Bob Martinez",
+    "segment": "retail",
+    "account_age_months": 14,
+    "products": ["savings", "credit_card"],
+    "lifetime_value": 890.00,
+    "email": "bob.m@example.com",
+    "preferred_channel": "email"
+  },
+  "C-1003": {
+    "name": "Carol Williams",
+    "segment": "premium",
+    "account_age_months": 28,
+    "products": ["savings", "investment", "credit_card"],
+    "lifetime_value": 5200.75,
+    "email": "carol.w@example.com",
+    "preferred_channel": "email"
+  },
+  "C-1004": {
+    "name": "David Park",
+    "segment": "retail",
+    "account_age_months": 5,
+    "products": ["savings"],
+    "lifetime_value": 210.00,
+    "email": "david.p@example.com",
+    "preferred_channel": "app"
+  },
+  "C-1005": {
+    "name": "Emma Thompson",
+    "segment": "premium",
+    "account_age_months": 42,
+    "products": ["savings", "investment", "mortgage"],
+    "lifetime_value": 12400.00,
+    "email": "emma.t@example.com",
+    "preferred_channel": "phone"
+  },
+  "C-1006": {
+    "name": "Frank Liu",
+    "segment": "vip",
+    "account_age_months": 67,
+    "products": ["savings", "investment", "credit_card", "mortgage", "wealth_management"],
+    "lifetime_value": 85000.00,
+    "email": "frank.liu@example.com",
+    "preferred_channel": "phone"
+  },
+  "C-1007": {
+    "name": "Grace Kim",
+    "segment": "retail",
+    "account_age_months": 11,
+    "products": ["savings", "credit_card"],
+    "lifetime_value": 650.25,
+    "email": "grace.k@example.com",
+    "preferred_channel": "email"
+  },
+  "C-1008": {
+    "name": "Henry Osei",
+    "segment": "premium",
+    "account_age_months": 33,
+    "products": ["savings", "investment"],
+    "lifetime_value": 7800.00,
+    "email": "henry.o@example.com",
+    "preferred_channel": "email"
+  },
+  "C-1009": {
+    "name": "Isabel Santos",
+    "segment": "retail",
+    "account_age_months": 19,
+    "products": ["savings", "credit_card"],
+    "lifetime_value": 1100.00,
+    "email": "isabel.s@example.com",
+    "preferred_channel": "app"
+  },
+  "C-1010": {
+    "name": "James Nguyen",
+    "segment": "vip",
+    "account_age_months": 89,
+    "products": ["savings", "investment", "credit_card", "mortgage"],
+    "lifetime_value": 62000.00,
+    "email": "james.n@example.com",
+    "preferred_channel": "phone"
+  },
+  "C-1011": {
+    "name": "Kate Brown",
+    "segment": "premium",
+    "account_age_months": 15,
+    "products": ["savings", "investment"],
+    "lifetime_value": 3100.00,
+    "email": "kate.b@example.com",
+    "preferred_channel": "email"
+  },
+  "C-1012": {
+    "name": "Leo Andrade",
+    "segment": "retail",
+    "account_age_months": 7,
+    "products": ["savings"],
+    "lifetime_value": 340.00,
+    "email": "leo.a@example.com",
+    "preferred_channel": "app"
+  },
+  "C-1234": {
+    "name": "Maria Rossi",
+    "segment": "premium",
+    "account_age_months": 24,
+    "products": ["savings", "investment", "credit_card"],
+    "lifetime_value": 6800.00,
+    "email": "maria.r@example.com",
+    "preferred_channel": "email",
+    "notes": "Previously active trader, activity dropped sharply in Q1 2026"
+  },
+  "C-5678": {
+    "name": "Nathan Brooks",
+    "segment": "vip",
+    "account_age_months": 72,
+    "products": ["savings", "investment", "credit_card", "mortgage", "wealth_management"],
+    "lifetime_value": 94500.00,
+    "email": "nathan.b@example.com",
+    "preferred_channel": "phone"
+  }
+}

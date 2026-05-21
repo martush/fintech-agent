@@ -1,0 +1,97 @@
+{
+  "C-1001": [
+    {"transaction_id": "TXN-10010", "date": "2026-05-10", "type": "deposit", "instrument": null, "amount": 500.00, "direction": "in", "description": "Monthly savings transfer"},
+    {"transaction_id": "TXN-10011", "date": "2026-04-10", "type": "deposit", "instrument": null, "amount": 500.00, "direction": "in", "description": "Monthly savings transfer"},
+    {"transaction_id": "TXN-10012", "date": "2026-03-10", "type": "deposit", "instrument": null, "amount": 300.00, "direction": "in", "description": "Monthly savings transfer"}
+  ],
+  "C-1002": [
+    {"transaction_id": "TXN-10020", "date": "2026-05-15", "type": "payment", "instrument": null, "amount": 240.50, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-10021", "date": "2026-05-01", "type": "deposit", "instrument": null, "amount": 1200.00, "direction": "in", "description": "Salary deposit"},
+    {"transaction_id": "TXN-10022", "date": "2026-04-15", "type": "payment", "instrument": null, "amount": 198.75, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-10023", "date": "2026-04-01", "type": "deposit", "instrument": null, "amount": 1200.00, "direction": "in", "description": "Salary deposit"}
+  ],
+  "C-1003": [
+    {"transaction_id": "TXN-10030", "date": "2026-05-15", "type": "trade", "instrument": "NVDA", "amount": 4200.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10031", "date": "2026-05-08", "type": "trade", "instrument": "AAPL", "amount": 1800.00, "direction": "sell", "description": "Limit order"},
+    {"transaction_id": "TXN-10032", "date": "2026-04-22", "type": "trade", "instrument": "SPY", "amount": 3100.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10033", "date": "2026-04-05", "type": "deposit", "instrument": null, "amount": 5000.00, "direction": "in", "description": "Investment account funding"},
+    {"transaction_id": "TXN-10034", "date": "2026-03-18", "type": "trade", "instrument": "MSFT", "amount": 2600.00, "direction": "buy", "description": "Market order"}
+  ],
+  "C-1004": [
+    {"transaction_id": "TXN-10040", "date": "2026-05-05", "type": "deposit", "instrument": null, "amount": 150.00, "direction": "in", "description": "Manual transfer"},
+    {"transaction_id": "TXN-10041", "date": "2026-04-05", "type": "deposit", "instrument": null, "amount": 150.00, "direction": "in", "description": "Manual transfer"}
+  ],
+  "C-1005": [
+    {"transaction_id": "TXN-10050", "date": "2026-05-08", "type": "trade", "instrument": "QQQ", "amount": 8500.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10051", "date": "2026-05-01", "type": "payment", "instrument": null, "amount": 1950.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-10052", "date": "2026-04-18", "type": "trade", "instrument": "AAPL", "amount": 3200.00, "direction": "sell", "description": "Take profit"},
+    {"transaction_id": "TXN-10053", "date": "2026-04-01", "type": "payment", "instrument": null, "amount": 1950.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-10054", "date": "2026-03-20", "type": "trade", "instrument": "TSLA", "amount": 2800.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10055", "date": "2026-03-01", "type": "payment", "instrument": null, "amount": 1950.00, "direction": "out", "description": "Mortgage payment"}
+  ],
+  "C-1006": [
+    {"transaction_id": "TXN-10060", "date": "2026-05-16", "type": "trade", "instrument": "BTC-USD", "amount": 25000.00, "direction": "buy", "description": "Crypto allocation rebalance"},
+    {"transaction_id": "TXN-10061", "date": "2026-05-12", "type": "trade", "instrument": "AMZN", "amount": 18000.00, "direction": "sell", "description": "Portfolio rebalance"},
+    {"transaction_id": "TXN-10062", "date": "2026-05-01", "type": "payment", "instrument": null, "amount": 4200.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-10063", "date": "2026-04-28", "type": "trade", "instrument": "GOOGL", "amount": 31000.00, "direction": "buy", "description": "Strategic accumulation"},
+    {"transaction_id": "TXN-10064", "date": "2026-04-10", "type": "trade", "instrument": "SPY", "amount": 50000.00, "direction": "buy", "description": "Quarterly rebalance"},
+    {"transaction_id": "TXN-10065", "date": "2026-03-31", "type": "transfer", "instrument": null, "amount": 100000.00, "direction": "in", "description": "External portfolio consolidation"}
+  ],
+  "C-1007": [
+    {"transaction_id": "TXN-10070", "date": "2026-05-12", "type": "payment", "instrument": null, "amount": 175.00, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-10071", "date": "2026-05-01", "type": "deposit", "instrument": null, "amount": 900.00, "direction": "in", "description": "Salary deposit"},
+    {"transaction_id": "TXN-10072", "date": "2026-04-12", "type": "payment", "instrument": null, "amount": 210.50, "direction": "out", "description": "Credit card payment"}
+  ],
+  "C-1008": [
+    {"transaction_id": "TXN-10080", "date": "2026-03-18", "type": "trade", "instrument": "MSFT", "amount": 4500.00, "direction": "sell", "description": "Stop loss triggered"},
+    {"transaction_id": "TXN-10081", "date": "2026-03-05", "type": "trade", "instrument": "NVDA", "amount": 3800.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10082", "date": "2026-02-20", "type": "deposit", "instrument": null, "amount": 2000.00, "direction": "in", "description": "Investment account funding"},
+    {"transaction_id": "TXN-10083", "date": "2026-02-10", "type": "trade", "instrument": "AAPL", "amount": 2900.00, "direction": "buy", "description": "Market order"}
+  ],
+  "C-1009": [
+    {"transaction_id": "TXN-10090", "date": "2026-05-14", "type": "payment", "instrument": null, "amount": 320.00, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-10091", "date": "2026-05-01", "type": "deposit", "instrument": null, "amount": 1500.00, "direction": "in", "description": "Salary deposit"},
+    {"transaction_id": "TXN-10092", "date": "2026-04-14", "type": "payment", "instrument": null, "amount": 285.50, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-10093", "date": "2026-04-01", "type": "deposit", "instrument": null, "amount": 1500.00, "direction": "in", "description": "Salary deposit"}
+  ],
+  "C-1010": [
+    {"transaction_id": "TXN-10100", "date": "2026-05-17", "type": "trade", "instrument": "GOOGL", "amount": 22000.00, "direction": "buy", "description": "Limit order filled"},
+    {"transaction_id": "TXN-10101", "date": "2026-05-10", "type": "trade", "instrument": "ETH-USD", "amount": 15000.00, "direction": "sell", "description": "Take profit"},
+    {"transaction_id": "TXN-10102", "date": "2026-05-01", "type": "payment", "instrument": null, "amount": 2800.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-10103", "date": "2026-04-25", "type": "trade", "instrument": "MSFT", "amount": 19500.00, "direction": "buy", "description": "Strategic buy"},
+    {"transaction_id": "TXN-10104", "date": "2026-04-08", "type": "trade", "instrument": "AAPL", "amount": 8700.00, "direction": "sell", "description": "Partial exit"},
+    {"transaction_id": "TXN-10105", "date": "2026-04-01", "type": "payment", "instrument": null, "amount": 2800.00, "direction": "out", "description": "Mortgage payment"}
+  ],
+  "C-1011": [
+    {"transaction_id": "TXN-10110", "date": "2026-04-12", "type": "trade", "instrument": "SPY", "amount": 2200.00, "direction": "sell", "description": "Rebalance"},
+    {"transaction_id": "TXN-10111", "date": "2026-03-28", "type": "deposit", "instrument": null, "amount": 1000.00, "direction": "in", "description": "Investment account funding"},
+    {"transaction_id": "TXN-10112", "date": "2026-03-10", "type": "trade", "instrument": "AAPL", "amount": 1800.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-10113", "date": "2026-02-25", "type": "trade", "instrument": "MSFT", "amount": 2400.00, "direction": "buy", "description": "Dollar-cost average"}
+  ],
+  "C-1012": [
+    {"transaction_id": "TXN-10120", "date": "2026-05-08", "type": "deposit", "instrument": null, "amount": 200.00, "direction": "in", "description": "Manual transfer"},
+    {"transaction_id": "TXN-10121", "date": "2026-04-08", "type": "deposit", "instrument": null, "amount": 200.00, "direction": "in", "description": "Manual transfer"}
+  ],
+  "C-1234": [
+    {"transaction_id": "TXN-12340", "date": "2026-04-05", "type": "trade", "instrument": "AAPL", "amount": 2500.00, "direction": "sell", "description": "Position closed — no note"},
+    {"transaction_id": "TXN-12341", "date": "2026-03-22", "type": "trade", "instrument": "TSLA", "amount": 1800.00, "direction": "sell", "description": "Partial exit"},
+    {"transaction_id": "TXN-12342", "date": "2026-03-10", "type": "payment", "instrument": null, "amount": 95.00, "direction": "out", "description": "Credit card payment"},
+    {"transaction_id": "TXN-12343", "date": "2026-02-28", "type": "trade", "instrument": "NVDA", "amount": 3100.00, "direction": "sell", "description": "Take profit"},
+    {"transaction_id": "TXN-12344", "date": "2026-02-14", "type": "trade", "instrument": "SPY", "amount": 4200.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-12345", "date": "2026-01-30", "type": "trade", "instrument": "AAPL", "amount": 5600.00, "direction": "buy", "description": "Market order"},
+    {"transaction_id": "TXN-12346", "date": "2026-01-15", "type": "deposit", "instrument": null, "amount": 3000.00, "direction": "in", "description": "Investment account funding"},
+    {"transaction_id": "TXN-12347", "date": "2025-12-20", "type": "trade", "instrument": "MSFT", "amount": 2900.00, "direction": "buy", "description": "Year-end accumulation"}
+  ],
+  "C-5678": [
+    {"transaction_id": "TXN-56780", "date": "2026-05-19", "type": "trade", "instrument": "NVDA", "amount": 35000.00, "direction": "buy", "description": "Strategic position build"},
+    {"transaction_id": "TXN-56781", "date": "2026-05-14", "type": "trade", "instrument": "BTC-USD", "amount": 28000.00, "direction": "sell", "description": "Profit taking"},
+    {"transaction_id": "TXN-56782", "date": "2026-05-08", "type": "trade", "instrument": "GOOGL", "amount": 41000.00, "direction": "buy", "description": "Limit order"},
+    {"transaction_id": "TXN-56783", "date": "2026-05-01", "type": "payment", "instrument": null, "amount": 5100.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-56784", "date": "2026-04-25", "type": "trade", "instrument": "AMZN", "amount": 22000.00, "direction": "buy", "description": "Rebalance"},
+    {"transaction_id": "TXN-56785", "date": "2026-04-18", "type": "trade", "instrument": "TSLA", "amount": 18500.00, "direction": "sell", "description": "Take profit"},
+    {"transaction_id": "TXN-56786", "date": "2026-04-10", "type": "trade", "instrument": "SPY", "amount": 75000.00, "direction": "buy", "description": "Quarterly rebalance"},
+    {"transaction_id": "TXN-56787", "date": "2026-04-01", "type": "payment", "instrument": null, "amount": 5100.00, "direction": "out", "description": "Mortgage payment"},
+    {"transaction_id": "TXN-56788", "date": "2026-03-28", "type": "trade", "instrument": "MSFT", "amount": 30000.00, "direction": "buy", "description": "Strategic accumulation"},
+    {"transaction_id": "TXN-56789", "date": "2026-03-15", "type": "transfer", "instrument": null, "amount": 50000.00, "direction": "in", "description": "Quarterly cash injection from external account"}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "C-1001": {
+    "score": 0.28,
+    "risk_level": "low",
+    "factors": ["short_account_age", "single_product"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1002": {
+    "score": 0.21,
+    "risk_level": "low",
+    "factors": ["regular_payments", "consistent_deposits"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1003": {
+    "score": 0.14,
+    "risk_level": "low",
+    "factors": [],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1004": {
+    "score": 0.45,
+    "risk_level": "medium",
+    "factors": ["very_short_account_age", "single_product", "low_balance"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1005": {
+    "score": 0.11,
+    "risk_level": "low",
+    "factors": [],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1006": {
+    "score": 0.05,
+    "risk_level": "low",
+    "factors": [],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1007": {
+    "score": 0.33,
+    "risk_level": "low",
+    "factors": ["short_account_age", "no_investment_product"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1008": {
+    "score": 0.61,
+    "risk_level": "medium",
+    "factors": ["no_recent_trades", "decreased_login_frequency", "no_new_product_engagement"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1009": {
+    "score": 0.24,
+    "risk_level": "low",
+    "factors": ["no_investment_product"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1010": {
+    "score": 0.07,
+    "risk_level": "low",
+    "factors": [],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1011": {
+    "score": 0.58,
+    "risk_level": "medium",
+    "factors": ["no_recent_trades", "short_account_age", "low_lifetime_value"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1012": {
+    "score": 0.41,
+    "risk_level": "medium",
+    "factors": ["short_account_age", "single_product", "low_balance", "infrequent_logins"],
+    "last_calculated": "2026-05-19"
+  },
+  "C-1234": {
+    "score": 0.82,
+    "risk_level": "high",
+    "factors": [
+      "no_recent_trades",
+      "open_high_priority_support_ticket",
+      "fee_dispute",
+      "decreased_login_frequency",
+      "transaction_volume_drop_60pct"
+    ],
+    "last_calculated": "2026-05-19"
+  },
+  "C-5678": {
+    "score": 0.08,
+    "risk_level": "low",
+    "factors": [],
+    "last_calculated": "2026-05-19"
+  }
+}

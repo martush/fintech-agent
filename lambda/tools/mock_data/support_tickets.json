@@ -1,0 +1,95 @@
+{
+  "C-1001": [],
+  "C-1002": [
+    {
+      "ticket_id": "TKT-20021",
+      "date": "2026-03-14",
+      "category": "card_services",
+      "subject": "Replacement card not received after 10 days",
+      "status": "resolved",
+      "priority": "normal",
+      "resolution": "Card resent via express post; resolved in 2 days"
+    }
+  ],
+  "C-1003": [],
+  "C-1004": [
+    {
+      "ticket_id": "TKT-20041",
+      "date": "2026-05-02",
+      "category": "account_access",
+      "subject": "Cannot log in via mobile app",
+      "status": "resolved",
+      "priority": "normal",
+      "resolution": "Password reset and MFA re-enrollment completed"
+    }
+  ],
+  "C-1005": [],
+  "C-1006": [
+    {
+      "ticket_id": "TKT-20061",
+      "date": "2026-04-20",
+      "category": "wealth_management",
+      "subject": "Quarterly portfolio review meeting request",
+      "status": "resolved",
+      "priority": "normal",
+      "resolution": "Meeting scheduled and completed with relationship manager"
+    }
+  ],
+  "C-1007": [],
+  "C-1008": [
+    {
+      "ticket_id": "TKT-20081",
+      "date": "2026-04-28",
+      "category": "trading",
+      "subject": "Stop loss order did not execute at expected price",
+      "status": "open",
+      "priority": "normal",
+      "resolution": null
+    }
+  ],
+  "C-1009": [],
+  "C-1010": [],
+  "C-1011": [
+    {
+      "ticket_id": "TKT-20111",
+      "date": "2026-04-18",
+      "category": "account_management",
+      "subject": "Questions about investment account fees",
+      "status": "resolved",
+      "priority": "normal",
+      "resolution": "Fee schedule explained; customer acknowledged"
+    }
+  ],
+  "C-1012": [],
+  "C-1234": [
+    {
+      "ticket_id": "TKT-12341",
+      "date": "2026-05-08",
+      "category": "account_management",
+      "subject": "Dispute: monthly account management fee charged incorrectly",
+      "status": "open",
+      "priority": "high",
+      "resolution": null
+    },
+    {
+      "ticket_id": "TKT-12342",
+      "date": "2026-03-15",
+      "category": "trading",
+      "subject": "Platform outage — missed a trade entry during maintenance window",
+      "status": "resolved",
+      "priority": "normal",
+      "resolution": "Credit of $25 applied; customer acknowledged but expressed frustration"
+    }
+  ],
+  "C-5678": [
+    {
+      "ticket_id": "TKT-56781",
+      "date": "2026-05-10",
+      "category": "wealth_management",
+      "subject": "Annual strategy review — request for updated portfolio allocation proposal",
+      "status": "in_progress",
+      "priority": "normal",
+      "resolution": null
+    }
+  ]
+}
