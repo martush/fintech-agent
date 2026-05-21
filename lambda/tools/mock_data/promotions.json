@@ -1,0 +1,79 @@
+[
+  {
+    "promo_id": "PROMO-001",
+    "name": "Premium Loyalty Bonus",
+    "description": "Earn 2x rewards points on all trades for 90 days",
+    "eligible_segments": ["premium"],
+    "offer_value": "Up to $500 in rewards",
+    "expiry": "2026-06-30",
+    "type": "retention",
+    "channel": "email",
+    "targeting_note": "Best for active traders who respond to value-add rewards"
+  },
+  {
+    "promo_id": "PROMO-002",
+    "name": "VIP Concierge Upgrade",
+    "description": "3 months of dedicated relationship manager access at no additional cost",
+    "eligible_segments": ["premium", "vip"],
+    "offer_value": "$300 value",
+    "expiry": "2026-07-31",
+    "type": "upgrade",
+    "channel": "phone",
+    "targeting_note": "High-touch offer — deliver via personal outreach, not mass email"
+  },
+  {
+    "promo_id": "PROMO-003",
+    "name": "Zero-Commission Trading Bundle",
+    "description": "100 commission-free trades valid for 6 months",
+    "eligible_segments": ["premium", "vip"],
+    "offer_value": "Up to $200 in commission savings",
+    "expiry": "2026-09-30",
+    "type": "retention",
+    "channel": "app_notification",
+    "targeting_note": "Ideal for customers who have paused trading due to cost concerns"
+  },
+  {
+    "promo_id": "PROMO-004",
+    "name": "Savings Rate Booster",
+    "description": "4.5% APY on savings for 6 months (vs standard 2.8%)",
+    "eligible_segments": ["retail", "premium"],
+    "offer_value": "Approx. $170 extra interest per $10,000 held",
+    "expiry": "2026-08-31",
+    "type": "engagement",
+    "channel": "email",
+    "targeting_note": "Strong hook for customers focused on savings rather than trading"
+  },
+  {
+    "promo_id": "PROMO-005",
+    "name": "Welcome Back Trade Bonus",
+    "description": "$50 account credit applied after first trade following 30+ days of trading inactivity",
+    "eligible_segments": ["premium", "vip"],
+    "offer_value": "$50 account credit",
+    "expiry": "2026-06-15",
+    "type": "reactivation",
+    "channel": "email",
+    "targeting_note": "Specifically designed for lapsed traders — urgency from expiry date is a key lever"
+  },
+  {
+    "promo_id": "PROMO-006",
+    "name": "Retail Refer-a-Friend",
+    "description": "Earn $25 for each friend who opens and funds an account",
+    "eligible_segments": ["retail"],
+    "offer_value": "$25 per referral, up to $200 total",
+    "expiry": "2026-12-31",
+    "type": "acquisition",
+    "channel": "app_notification",
+    "targeting_note": "Growth lever for retail segment; not suited for retention of at-risk customers"
+  },
+  {
+    "promo_id": "PROMO-007",
+    "name": "Fee Waiver — 3 Months",
+    "description": "Monthly account management fee waived for 3 consecutive months",
+    "eligible_segments": ["premium", "vip"],
+    "offer_value": "Up to $90 saved",
+    "expiry": "2026-06-30",
+    "type": "retention",
+    "channel": "email",
+    "targeting_note": "Reserved for customers with active fee disputes or formal complaints — use with escalation cases"
+  }
+]
